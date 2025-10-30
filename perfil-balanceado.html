@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Perfil Balanceado | Bússola Financeira</title>
+  <link rel="stylesheet" href="perfil-balanceado.css">
+  <link rel="shortcut icon" href="icone bussola.png" type="image/x-icon">
+</head>
+<body>
+  <header>
+    <img src="icone bussola.png" alt="Logo Bússola Financeira" class="logo">
+    <button class="btn-menu" onclick="voltarMenu()">Voltar ao Menu</button>
+  </header>
+
+  <main class="perfil-container">
+    <!-- Lado esquerdo: gráfico -->
+    <section class="grafico">
+      <h2>Gráfico do Perfil</h2>
+      <canvas id="graficoPerfil"></canvas>
+    </section>
+
+    <!-- Lado direito: informações do perfil -->
+    <section class="info-perfil">
+      <h1 class="perfil-nome">Balanceado</h1>
+      <p class="frase-destaque">Você busca um meio-termo entre risco e retorno, combinando segurança e crescimento em sua carteira de investimentos.</p>
+
+      <div class="card">
+        <h2>O que é o perfil balanceado?</h2>
+        <p>Investidores balanceados alocam o patrimônio em diferentes classes de ativos, combinando parte em renda variável, como ações, e parte em renda fixa, garantindo estabilidade e retornos consistentes. Esse perfil é similar ao moderado, mas com maior exposição à renda variável.</p>
+      </div>
+
+      <div class="card">
+        <h2>Características principais</h2>
+        <ul>
+          <li>Busca por equilíbrio: não é totalmente conservador nem arrojado, busca rentabilidade sem abrir mão de segurança.</li>
+          <li>Alocação em diferentes classes de ativos: combina renda fixa e variável na carteira.</li>
+          <li>Renda variável: parte da carteira busca retornos maiores com ações e ativos internacionais.</li>
+          <li>Renda fixa: parte da carteira oferece estabilidade com Fundos DI, títulos pré/pós-fixados ou atrelados ao IPCA.</li>
+          <li>Estratégia de diversificação: diferentes ativos compensam eventuais perdas em outros.</li>
+          <li>Flexibilidade: divisão típica é cerca de 60% renda fixa e 40% renda variável.</li>
+          <li>Rebalanceamento: carteira revisada periodicamente para manter alinhamento com perfil e objetivos.</li>
+        </ul>
+      </div>
+
+      <div class="card">
+        <h2>Estratégia de alocação</h2>
+        <ul>
+          <li>Renda fixa: segurança e liquidez, com fundos e títulos de baixo risco.</li>
+          <li>Renda variável: busca de crescimento, incluindo ações e ETFs.</li>
+          <li>Investimentos alternativos: pequena exposição para diversificação adicional.</li>
+        </ul>
+      </div>
+    </section>
+  </main>
+
+  <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+  <script src="perfil-balanceado.js"></script>
+  <script>
+    function voltarMenu() {
+      window.location.href = "../../menu.html"; // ajuste conforme seu menu principal
+    }
+  </script>
+</body>
+</html>

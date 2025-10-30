@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&family=Poppins&display=swap"
+        rel="stylesheet">
+    <link rel="shortcut icon" href="icone bussola.png" type="image/x-icon">
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+    <title>Login</title>
+</head>
+
+<body>
+    <!--CONTAINER-->
+    <section class="containerPai">
+        <div class="card cadastroActive">
+            <div class="esquerda">
+                <!-- Form Login -->
+                <div class="formLogin">
+                    <h2>Fazer Login <br></h2>
+                    <form>
+                        <input type="text" name="email" placeholder="Email" required>
+                        <input type="password" name="senha" placeholder="Senha" required>
+                        <a href="menu.html" type="submit">Entrar</a>
+                    </form>
+                </div>
+
+                <!-- ALREADY HAVE AN ACCOUNT(LOGIN) -->
+
+                <div class="facaLogin">
+                    <h2>Já tem </br>uma conta?</h2>
+                    <p><br>Caso já tenha uma conta, é só fazer o login e prosseguir para o site com as melhores informações para o seu investimento financeiro
+                    <br>
+                    <br>
+                    <br>
+                    <br>
+                    </p>
+                   
+                    <button class="loginButton">Faça Login</button>
+                </div>
+            </div>
+            <div class="direita">
+
+                <!-- FORM REGISTER -->
+                <div class="formCadastro">
+                    <h2>Cadastro</h2>
+                    <form action="config.php" method="post">
+                        <input type="text" name="nome" placeholder="Nome" required>
+                        <input type="text" name="email" placeholder="Email" required>
+                        <input type="password" name="senha" placeholder="Senha" required>
+                        <input type="password" name="senha" placeholder="Confirme a sua senha" required>
+                        <a href="form.html" type="submit">Cadastrar</a>
+                    </form>
+                </div>
+
+                <!-- DONT HAVE ACCOUNT -->
+                <div class="facaCadastro">
+                    <h2>Ainda não tem </br>uma conta?</h2>
+                    <p>Caso ainda não tenha uma conta conosco, é importante criar uma para manter suas informações armazenadas. Seu login e sua senha são guardados com segurança em nosso site!
+
+                    </p>
+                    <button class="cadastroButton">Cadastre-se</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+</body>
+
+</html>

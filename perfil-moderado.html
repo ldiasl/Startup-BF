@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Perfil Moderado | Bússola Financeira</title>
+  <link rel="stylesheet" href="perfil-moderado.css">
+  <link rel="shortcut icon" href="icone bussola.png" type="image/x-icon">
+</head>
+<body>
+  <header>
+    <img src="icone bussola.png" alt="Logo Bússola Financeira" class="logo">
+    <button class="btn-menu" onclick="voltarMenu()">Voltar ao Menu</button>
+  </header>
+
+  <main class="perfil-container">
+    <!-- Lado esquerdo: gráfico -->
+    <section class="grafico">
+      <h2>Gráfico do Perfil</h2>
+      <canvas id="graficoPerfil"></canvas>
+    </section>
+
+    <!-- Lado direito: informações do perfil -->
+    <section class="info-perfil">
+      <h1 class="perfil-nome">Moderado</h1>
+      <p class="frase-destaque">Você busca equilíbrio entre segurança e rentabilidade, aceitando riscos moderados.</p>
+
+      <div class="card">
+        <h2>O que é o perfil moderado?</h2>
+        <p>Investidores moderados procuram um retorno maior que o conservador, mas sem assumir riscos muito altos. Costumam diversificar entre renda fixa e renda variável, mantendo equilíbrio entre segurança e crescimento.</p>
+      </div>
+
+      <div class="card">
+        <h2>Características principais</h2>
+        <ul>
+          <li>Aversão ao risco: Moderada, aceita pequenas oscilações no curto prazo.</li>
+          <li>Conhecimento do mercado: Alguma experiência com investimentos variados.</li>
+          <li>Horizonte de investimento: Médio prazo, geralmente 1 a 5 anos.</li>
+          <li>Resiliência emocional: Consegue lidar com pequenas variações de mercado.</li>
+        </ul>
+      </div>
+
+      <div class="card">
+        <h2>Estratégia de alocação</h2>
+        <ul>
+          <li>Renda fixa: Parcela significativa para segurança e liquidez.</li>
+          <li>Renda variável: Parte moderada para ganhos maiores, como ações e fundos de ações.</li>
+          <li>Investimentos alternativos: Pequena exposição opcional para diversificação.</li>
+        </ul>
+      </div>
+    </section>
+  </main>
+
+  <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+  <script src="perfil-moderado.js"></script>
+  <script>
+    function voltarMenu() {
+      window.location.href = "../../menu.html"; // ajuste conforme seu menu principal
+    }
+  </script>
+</body>
+</html>

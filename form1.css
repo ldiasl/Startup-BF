@@ -1,0 +1,145 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* ====== Estilo geral ====== */
+body {
+  margin: 0;
+  padding: 0;
+  font-family: "Poppins", sans-serif;
+  background: linear-gradient(135deg, #0d3b2e, #1a1a1a);
+  color: white;
+  height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+/* ====== Estrutura ====== */
+.question-section {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 90%;
+  max-width: 1000px;
+  border-radius: 25px;
+  overflow: hidden;
+  background: rgba(0, 0, 0, 0.4);
+  box-shadow: 0 0 25px rgba(0, 255, 136, 0.3);
+  border: 2px solid #00ff88;
+  animation: fadeIn 1.2s ease;
+}
+
+/* ====== Lado da logo ====== */
+.left-side {
+  flex: 1;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: linear-gradient(160deg, #0b2e23, #0f3d2d);
+  padding: 30px;
+}
+
+.logo {
+  width: 160px;
+  filter: drop-shadow(0 0 8px rgba(0, 255, 136, 0.5));
+  transition: transform 0.3s ease;
+}
+
+.logo:hover {
+  transform: scale(1.05);
+}
+
+/* ====== Lado da pergunta ====== */
+.right-side {
+  flex: 2;
+  padding: 50px;
+  text-align: left;
+}
+
+h1 {
+  color: #00ff88;
+  font-size: 1.8rem;
+  margin-bottom: 30px;
+}
+
+/* ====== Opções ====== */
+.options {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+.option {
+  background-color: rgba(255, 255, 255, 0.08);
+  color: white;
+  border: 1px solid #00ff88;
+  border-radius: 10px;
+  padding: 14px 20px;
+  font-size: 1rem;
+  cursor: pointer;
+  text-align: left;
+  transition: all 0.3s ease;
+}
+
+.option:hover {
+  background-color: rgba(0, 255, 136, 0.15);
+  transform: translateX(5px);
+}
+
+.option.selected {
+  background-color: #00ff88;
+  color: #0d3b2e;
+  font-weight: bold;
+  transform: scale(1.02);
+}
+
+/* ====== Botão de avançar ====== */
+
+.btnAvancar {
+  text-decoration: none;
+  background-color: #00ff88;
+  color: #1a1a1a;
+  border: none;
+  border-radius: 30px;
+  padding: 14px 50px;
+  font-size: 1.1rem;
+  font-weight: bold;
+  cursor: pointer;
+  transition: 0.3s;
+  margin-top: 40px;
+  display: block;
+  text-align: center;
+}
+
+.btnAvancar:hover {
+  background-color: white;
+  transform: scale(1.05);
+  color: #0d3b2e;
+}
+/* ====== Animação ====== */
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(20px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+/* ====== Responsividade ====== */
+@media (max-width: 850px) {
+  .question-section {
+    flex-direction: column;
+  }
+  
+  .left-side {
+    padding: 20px;
+  }
+
+  .right-side {
+    padding: 30px;
+  }
+
+  .logo {
+    width: 120px;
+  }
+}

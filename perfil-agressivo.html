@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Perfil Agressivo | Bússola Financeira</title>
+  <link rel="stylesheet" href="perfil-agressivo.css">
+  <link rel="shortcut icon" href="icone bussola.png" type="image/x-icon">
+</head>
+<body>
+  <header>
+    <img src="icone bussola.png" alt="Logo Bússola Financeira" class="logo">
+    <button class="btn-menu" onclick="voltarMenu()">Voltar ao Menu</button>
+  </header>
+
+  <main class="perfil-container">
+    <!-- Lado esquerdo: gráfico -->
+    <section class="grafico">
+      <h2>Gráfico do Perfil</h2>
+      <canvas id="graficoPerfil"></canvas>
+    </section>
+
+    <!-- Lado direito: informações do perfil -->
+    <section class="info-perfil">
+      <h1 class="perfil-nome">Agressivo</h1>
+      <p class="frase-destaque">Você busca alta rentabilidade assumindo riscos elevados e aproveitando oportunidades no mercado.</p>
+
+      <div class="card">
+        <h2>O que é o perfil agressivo?</h2>
+        <p>O investidor agressivo busca maior rentabilidade através da assunção de riscos significativos. Geralmente tem experiência no mercado financeiro, conforto com volatilidade e foco em retornos altos a longo prazo.</p>
+      </div>
+
+      <div class="card">
+        <h2>Características principais</h2>
+        <ul>
+          <li>Aversão ao risco: Baixa, prioriza altos retornos mesmo com riscos.</li>
+          <li>Conhecimento do mercado: Maior experiência e entendimento dos investimentos.</li>
+          <li>Horizonte de investimento: Foco em longo prazo, como imóveis ou patrimônio.</li>
+          <li>Resiliência emocional: Controle emocional para enfrentar oscilações do mercado.</li>
+        </ul>
+      </div>
+
+      <div class="card">
+        <h2>Estratégia de alocação</h2>
+        <ul>
+          <li>Renda variável: Maioria dos recursos em ações, fundos, derivativos e criptomoedas.</li>
+          <li>Renda fixa: Pequena parte para liquidez e diversificação.</li>
+          <li>Outros ativos: Private equity e investimentos internacionais.</li>
+        </ul>
+      </div>
+    </section>
+  </main>
+
+  <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+  <script src="perfil-agressivo.js"></script>
+  <script>
+    function voltarMenu() {
+      window.location.href = "../../menu.html"; // ajustar para o menu principal
+    }
+  </script>
+</body>
+</html>

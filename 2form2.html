@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Pergunta 2 | Bússola Financeira</title>
+  <link rel="stylesheet" href="2form2.css">
+  <link rel="shortcut icon" href="fotos/icone bussola.png" type="image/x-icon">
+</head>
+<body>
+  <div class="form-wrapper">
+    <div class="form-container">
+      <div class="logo-area">
+        <img src="fotos/icone bussola.png" alt="Logo Bússola Financeira" class="logo">
+      </div>
+      <!-- QUESTION 2 -->
+      <div class="form-content">
+        <h2><span class="highlight">Pergunta 2:</span></h2>
+        <h1>Como você reagiria a uma queda em seus investimentos?</h1>
+        <!-- OPTIONS -->
+        <div class="options">
+          <button class="option-btn">Venderia minhas ações com medo de maiores prejuízos</button>
+          <button class="option-btn">Estudaria o mercado com cautela, ainda assim cogitando vender as ações a qualquer momento </button>
+          <button class="option-btn">Deixaria os investimentos do jeito que estão </button>
+          <button class="option-btn">Compraria mais, visando uma recuperação futura</button>
+        </div>
+
+        <a href="3form-input3.html" class="next-btn">Próximo</a>
+      </div>
+    </div>
+  </div>
+
+  <script>
+    // SELECT THE BUTTON AND HAPPEN AN EVENT
+    const buttons = document.querySelectorAll('.option-btn');
+    buttons.forEach(btn => {
+      btn.addEventListener('click', () => {
+        buttons.forEach(b => b.classList.remove('selected'));
+        btn.classList.add('selected');
+      });
+    });
+  </script>
+</body>
+</html>

@@ -1,0 +1,181 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;500;700&display=swap');
+
+body {
+  margin: 0;
+  padding: 0;
+  font-family: 'Poppins', sans-serif;
+  background: linear-gradient(#212b21, #0f793d);
+  color: white;
+  height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+/* Estrutura geral */
+.intro-container {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  width: 80%;
+  max-width: 1000px;
+  background: rgba(0, 0, 0, 0.199);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  backdrop-filter: blur(10px);
+  border-radius: 25px;
+  padding: 60px;
+  box-shadow: 0 0 25px rgba(0, 0, 0, 0.3);
+}
+
+/* Logo lateral */
+.logo-area {
+  flex: 1;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.logo {
+  width: 180px;
+  height: auto;
+}
+
+/* Conteúdo principal */
+.intro-content {
+  flex: 2;
+  text-align: left;
+  padding-left: 40px;
+}
+
+h1 {
+  font-size: 2.2rem;
+  margin-bottom: 15px;
+}
+
+.highlight {
+  color: #00c853;
+  font-weight: 700;
+}
+
+.subtitle {
+  font-size: 1.1rem;
+  margin-bottom: 15px;
+  color: #e6e6e6;
+}
+
+.description {
+  font-size: 0.95rem;
+  color: #c9c9c9;
+  margin-bottom: 40px;
+  max-width: 500px;
+}
+
+/* Botão */
+.start-btn {
+display: inline-block;
+  padding: 12px 25px;
+  border: 2px solid #00c853;
+  color: #00c853;
+  text-decoration: none;
+  border-radius: 6px;
+  font-weight: bold;
+  transition: all 0.3s ease;
+}
+
+.start-btn:hover {
+  background-color: #00c853;
+  color: #0c0c0c;
+  transform: scale(1.05);
+  box-shadow: 0 0 12px rgba(0, 200, 83, 0.5);
+}
+
+.hint {
+  font-size: 0.85rem;
+  color: #ccc;
+  margin-top: 15px;
+}
+
+/* Responsivo */
+@media (max-width: 768px) {
+  .intro-container {
+    flex-direction: column;
+    text-align: center;
+    padding: 40px 25px;
+  }
+
+  .intro-content {
+    padding-left: 0;
+  }
+
+  .logo {
+    width: 120px;
+    margin-bottom: 25px;
+  }
+}
+/* ===== RODAPÉ ===== */
+.footer {
+  background-color: #222; /* Preto suave */
+  color: #f1f1f1;
+  text-align: center;
+  padding: 40px 10%;
+  margin-top: 60px;
+}
+
+.footer-content {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 20px;
+}
+
+.footer-logo img {
+  width: 70px;
+  height: auto;
+  margin-bottom: 10px;
+}
+
+.footer-logo h2 {
+  margin: 0;
+  font-size: 1.5rem;
+  color: #fff;
+}
+
+.footer-logo h2 span {
+  color: #00c853;
+}
+
+.footer-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 20px;
+}
+
+.footer-links a {
+  color: #ccc;
+  text-decoration: none;
+  font-size: 0.95rem;
+  transition: color 0.3s;
+}
+
+.footer-links a:hover {
+  color: #00c853;
+}
+
+.footer-copy {
+  font-size: 0.85rem;
+  color: #aaa;
+  margin-top: 10px;
+}
+
+/* Responsivo */
+@media (max-width: 600px) {
+  .footer-links {
+    flex-direction: column;
+    gap: 10px;
+  }
+}

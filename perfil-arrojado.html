@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Perfil Arrojado | Bússola Financeira</title>
+  <link rel="stylesheet" href="perfil-arrojado.css">
+  <link rel="shortcut icon" href="icone bussola.png" type="image/x-icon">
+</head>
+<body>
+  <header>
+    <img src="icone bussola.png" alt="Logo Bússola Financeira" class="logo">
+    <button class="btn-menu" onclick="voltarMenu()">Voltar ao Menu</button>
+  </header>
+
+  <main class="perfil-container">
+    <!-- Lado esquerdo: gráfico -->
+    <section class="grafico">
+      <h2>Gráfico do Perfil</h2>
+      <canvas id="graficoPerfil"></canvas>
+    </section>
+
+    <!-- Lado direito: informações do perfil -->
+    <section class="info-perfil">
+      <h1 class="perfil-nome">Arrojado</h1>
+      <p class="frase-destaque">Você busca retornos significativos assumindo riscos controlados e estratégias diversificadas.</p>
+
+      <div class="card">
+        <h2>O que é o perfil arrojado?</h2>
+        <p>Investidores arrojados procuram ganhos maiores que a média, aceitando oscilações moderadas no curto prazo. Geralmente têm experiência com investimentos de risco e mantêm foco em retornos de médio a longo prazo.</p>
+      </div>
+
+      <div class="card">
+        <h2>Características principais</h2>
+        <ul>
+          <li>Aversão ao risco: Moderada, aceita perdas temporárias para maiores retornos.</li>
+          <li>Conhecimento do mercado: Boa experiência com renda variável.</li>
+          <li>Horizonte de investimento: Médio a longo prazo.</li>
+          <li>Resiliência emocional: Consegue lidar com volatilidade moderada.</li>
+        </ul>
+      </div>
+
+      <div class="card">
+        <h2>Estratégia de alocação</h2>
+        <ul>
+          <li>Renda variável: Parcela significativa em ações, fundos e ETFs.</li>
+          <li>Renda fixa: Mantém parte para liquidez e segurança.</li>
+          <li>Investimentos alternativos: Pequena exposição em ativos alternativos ou internacionais.</li>
+        </ul>
+      </div>
+    </section>
+  </main>
+
+  <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+  <script src="perfil-arrojado.js"></script>
+  <script>
+    function voltarMenu() {
+      window.location.href = "../../menu.html"; 
+    }
+  </script>
+</body>
+</html>

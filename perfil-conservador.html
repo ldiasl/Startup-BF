@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Perfil Conservador | Bússola Financeira</title>
+  <link rel="stylesheet" href="perfil-conservador.css">
+  <link rel="shortcut icon" href="icone bussola.png" type="image/x-icon">
+</head>
+<body>
+  <header>
+    <img src="icone bussola.png" alt="Logo Bússola Financeira" class="logo">
+    <button class="btn-menu" onclick="voltarMenu()">Voltar ao Menu</button>
+  </header>
+
+  <main class="perfil-container">
+    <!-- Lado esquerdo: gráfico -->
+    <section class="grafico">
+      <h2>Gráfico do Perfil</h2>
+      <canvas id="graficoPerfil"></canvas>
+    </section>
+
+    <!-- Lado direito: informações do perfil -->
+    <section class="info-perfil">
+      <h1 class="perfil-nome">Conservador</h1>
+      <p class="frase-destaque">Você é um investidor que prioriza segurança e estabilidade.</p>
+
+      <div class="card">
+        <h2>O que é o perfil conservador?</h2>
+        <p>Investidores com perfil conservador têm baixa tolerância ao risco e buscam preservar o capital. Prioridade em segurança e estabilidade, mesmo que isso signifique retornos mais modestos.</p>
+      </div>
+
+      <div class="card">
+        <h2>Melhores opções de investimento</h2>
+        <ul>
+          <li><strong>Tesouro Direto:</strong> Títulos públicos federais, altamente seguros.</li>
+          <li><strong>CDBs:</strong> Certificados de Depósito Bancário com proteção do FGC.</li>
+          <li><strong>LCIs e LCAs:</strong> Letras de Crédito Imobiliário e do Agronegócio, isentas de IR para pessoa física.</li>
+          <li><strong>Fundos de Renda Fixa:</strong> Maioria dos ativos em renda fixa, foco em segurança e liquidez.</li>
+          <li><strong>Ações Defensivas:</strong> Pequena parcela em empresas sólidas e com histórico de lucros estável.</li>
+        </ul>
+      </div>
+
+      <div class="card">
+        <h2>Características do perfil</h2>
+        <ul>
+          <li>Baixa tolerância ao risco</li>
+          <li>Preservação do capital</li>
+          <li>Previsibilidade nos retornos</li>
+          <li>Liquidez preferencial</li>
+          <li>Aversão à volatilidade</li>
+        </ul>
+      </div>
+
+      <div class="card">
+        <h2>Como investir de forma segura</h2>
+        <ul>
+          <li>Escolha produtos de renda fixa e com garantias.</li>
+          <li>Planeje aportes regulares e mantenha disciplina financeira.</li>
+          <li>Acompanhe o mercado, mas evite decisões impulsivas.</li>
+        </ul>
+      </div>
+    </section>
+  </main>
+
+  <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+  <script src="perfil-conservador.js"></script>
+  <script>
+    function voltarMenu() {
+      window.location.href = "../../menu.html"; // ajustar para seu menu principal
+    }
+  </script>
+
+   <footer class="footer">
+    <div class="footer-content">
+      <div class="footer-logo">
+        <img src="icone bussola.png" alt="Logo Bússola Financeira">
+        <h2>Bússola <span>Financeira</span></h2>
+      </div>
+
+      <div class="footer-links">
+        <a href="#">Sobre</a>
+        <a href="#">Serviços</a>
+        <a href="#">Contato</a>
+        <a href="#">Política de Privacidade</a>
+      </div>
+
+      <p class="footer-copy">
+        © 2025 Bússola Financeira. Todos os direitos reservados.
+      </p>
+    </div>
+  </footer>
+</body>
+</html>

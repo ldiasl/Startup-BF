@@ -1,0 +1,129 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* ======= BASE ======= */
+body {
+  margin: 0;
+  font-family: 'Poppins', sans-serif;
+  background: linear-gradient(#212b21, #0f793d); /* cinza escuro de fundo */
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+}
+
+/* ======= FORMULÁRIO ======= */
+.form-wrapper {
+  width: 90%;
+  max-width: 900px;
+}
+
+.form-container {
+  display: flex;
+  align-items: center;
+  background: rgba(0, 0, 0, 0.199);/* cinza do container */
+  border-radius: 20px;
+  box-shadow: 0 10px 25px rgba(0,0,0,0.4);
+  overflow: hidden;
+}
+
+.logo-area .logo {
+  max-width: 120px;
+  transition: transform 0.3s;
+}
+
+.logo-area .logo:hover {
+  transform: scale(1.1);
+}
+
+.form-content {
+  flex: 2;
+  padding: 50px;
+  color: #ffffff; /* verde claro para o texto */
+  text-align: center;
+}
+
+.form-content h1 {
+  font-size: 1.7rem;
+  margin-bottom: 40px;
+}
+
+.form-content h2 .highlight {
+  color: #00c853; /* verde destaque */
+  font-weight: 600;
+  font-size: 1.3rem;
+}
+
+.options {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+  margin-bottom: 40px;
+}
+
+.option-btn {
+  background: #3a3a3a;
+  border: 2px solid #ffffff;
+  color: #ffffff;
+  padding: 15px 25px;
+  font-size: 1rem;
+  border-radius: 12px;
+  font-weight: 500;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.option-btn:hover {
+  background: #29aa63;
+  color: #000000;
+  transform: scale(1.05);
+}
+
+.option-btn.selected {
+  background: #29aa63;
+  color: #000000;
+  border-color: #ffffff;
+}
+
+.next-btn {
+  display: inline-block;
+  padding: 12px 25px;
+  border: 2px solid #00c853;
+  color: #00c853;
+  text-decoration: none;
+  border-radius: 6px;
+  font-weight: bold;
+  transition: all 0.3s ease;
+}
+
+.next-btn:hover {
+  background-color: #00c853;
+  color: #0c0c0c;
+  transform: scale(1.05);
+  box-shadow: 0 0 12px rgba(0, 200, 83, 0.5);
+}
+
+/* ======= RESPONSIVO ======= */
+@media (max-width: 768px) {
+  .form-container {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  .logo-area {
+    width: 100%;
+    padding: 30px 0;
+  }
+
+  .form-content {
+    padding: 30px 20px;
+  }
+
+  .option-btn {
+    width: 100%;
+    text-align: center;
+  }
+}

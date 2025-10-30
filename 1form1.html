@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Pergunta 1 | Bússola Financeira</title>
+  <link rel="stylesheet" href="1form1.css">
+  <link rel="shortcut icon" href="fotos/icone bussola.png" type="image/x-icon">
+</head>
+<body>
+  <div class="form-wrapper">
+    <div class="form-container">
+      <div class="logo-area">
+        <img src="fotos/icone bussola.png" alt="Logo Bússola Financeira" class="logo">
+      </div>
+
+      <!--QUESTION 1-->
+      <div class="form-content">
+        <h2><span class="highlight">Pergunta 1:</span></h2>
+        <h1>Você possui alguma experiência ou conhecimento sobre investimentos?</h1>
+        <!-- OPTIONS -->
+        <div class="options">
+          <button class="option-btn">Nenhum conhecimento</button>
+          <button class="option-btn">Pouco conhecimento</button>
+          <button class="option-btn">Conhecimento intermediário</button>
+          <button class="option-btn">Conhecimento profundo</button>
+        </div>
+
+        <a href="2form2.html" class="next-btn">Próximo</a>
+      </div>
+    </div>
+  </div>
+
+  <script>
+    // SELECT THE BUTTON AND HAPPEN AN EVENT
+    const buttons = document.querySelectorAll('.option-btn');
+    buttons.forEach(btn => {
+      btn.addEventListener('click', () => {
+        buttons.forEach(b => b.classList.remove('selected'));
+        btn.classList.add('selected');
+      });
+    });
+  </script>
+</body>
+</html>
